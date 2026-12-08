@@ -1,0 +1,8 @@
+{
+  "schema": "devfun-arena-repo/1",
+  "repository": { "fullName": "devfun-org/openarena-github-test", "id": "1488934744" },
+  "branch": "main",
+  "steward": { "githubId": "51749330" },
+  "excludedAuthors": [],
+  "arenas": [{ "slug": "github-contrib" }]
+}
